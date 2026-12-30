@@ -1,0 +1,28 @@
+# Smithery configuration for yj-ai-mbti-mcp (https://smithery.ai/docs/config)
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        default: "https://yj-ai.xyz"
+        description: "Base origin for live read-only GEO JSON APIs (defaults to https://yj-ai.xyz)."
+      offline:
+        type: boolean
+        default: false
+        description: "Set true to skip network calls and serve strictly from the bundled offline dataset."
+  commandFunction: |-
+    (config) => {
+      const args = ["-y", "yj-ai-mbti-mcp"];
+      if (config?.baseUrl && config.baseUrl !== "https://yj-ai.xyz") {
+        args.push("--base-url", String(config.baseUrl));
+      }
+      if (config?.offline) {
+        args.push("--offline");
+      }
+      return { command: "npx", args };
+    }
+  exampleConfig:
+    baseUrl: "https://yj-ai.xyz"
+    offline: false

@@ -1,0 +1,55 @@
+{
+  "name": "yj-ai-mbti-mcp",
+  "version": "1.0.0",
+  "description": "Official read-only MCP server for MBTI心理志 / SixteenFolio (yj-ai.xyz) — 16 MBTI types, Beebe 1-8 cognitive stacks, 33 comparisons, compatibility, and test version recommendation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "MBTI心理志 / SixteenFolio <support@yj-ai.xyz>",
+  "homepage": "https://yj-ai.xyz/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiufengiii/mbti-mcp-server.git"
+  },
+  "bugs": {
+    "email": "support@yj-ai.xyz"
+  },
+  "main": "./src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "bin": {
+    "yj-ai-mbti-mcp": "./bin/mbti-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "smithery.yaml",
+    "glama.json"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mbti",
+    "16-personalities",
+    "jungian",
+    "cognitive-functions",
+    "compatibility",
+    "beebe-stack",
+    "personality-test",
+    "geo",
+    "stdio",
+    "streamable-http"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/mbti-mcp.mjs",
+    "start:http": "node ./bin/mbti-mcp.mjs --http --port 8790",
+    "test": "node --test test/server.test.mjs"
+  },
+  "mcpName": "xyz.yj-ai/mbti-mcp"
+}
