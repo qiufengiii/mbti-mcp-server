@@ -1,5 +1,7 @@
 # yj-ai-mbti-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/qiufengiii/mbti-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/qiufengiii/mbti-mcp-server)
+
 **MBTI心理志（[yj-ai.xyz](https://yj-ai.xyz/)）官方只读 MCP Server** — 零第三方运行时依赖（Node.js 18+ ESM），支持 `stdio` 与 `Streamable HTTP` 双模式，完整实现 MCP `2025-03-26` JSON-RPC 2.0 协议。
 
 > English documentation starts below the divider (`---`).
@@ -186,3 +188,14 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | node ./bin/mbti-mcp.mjs 
 SixteenFolio (`https://yj-ai.xyz/en`) is an independent educational self-discovery platform and is not affiliated with, endorsed by, or sponsored by The Myers-Briggs Company or the official MBTI® instrument. Not a clinical diagnostic tool.
 
 MIT License © 2026 MBTI心理志 / SixteenFolio.
+
+---
+
+## Glama MCP Server Listing
+
+[![qiufengiii/mbti-mcp-server MCP server](https://glama.ai/mcp/servers/qiufengiii/mbti-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/qiufengiii/mbti-mcp-server)
+
+You can preview this server on [Glama MCP Servers](https://glama.ai/mcp/servers/qiufengiii/mbti-mcp-server) before installing it locally:
+
+- Browse all 5 read-only tools and check the server's quality score
+- Test the server online directly using [MCP Inspector](https://glama.ai/mcp/inspector)
